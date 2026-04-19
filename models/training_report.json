@@ -1,0 +1,43 @@
+{
+  "dataset_mode": "augmented",
+  "image_shape": [
+    96,
+    96,
+    3
+  ],
+  "train_samples": 4513,
+  "test_samples": 1129,
+  "test_accuracy": 0.7927369475364685,
+  "test_loss": 0.6721211075782776,
+  "class_counts": {
+    "left": 1281,
+    "right": 1281,
+    "up": 350,
+    "down": 356,
+    "click": 62,
+    "noop": 2312
+  },
+  "epochs_ran": 20,
+  "predicted_examples": [
+    5,
+    0,
+    5,
+    5,
+    1,
+    4,
+    0,
+    5,
+    0,
+    0,
+    0,
+    3,
+    3,
+    5,
+    0,
+    5,
+    5,
+    5,
+    3,
+    5
+  ]
+}

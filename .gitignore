@@ -1,0 +1,10 @@
+tfvenv/
+dataset_cache/
+images/
+logs/
+__pycache__/
+*.pyc
+*.zip
+build/
+dist/
+*.spec
